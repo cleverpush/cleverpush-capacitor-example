@@ -1,4 +1,6 @@
 # Capacitor TestApp
+[![FOSSA Status](https://app.fossa.com/api/projects/git%2Bgithub.com%2Fcleverpush%2Fcleverpush-capacitor-example.svg?type=shield)](https://app.fossa.com/projects/git%2Bgithub.com%2Fcleverpush%2Fcleverpush-capacitor-example?ref=badge_shield)
+
 
 The Capacitor TestApp is used to develop new features and verify bug fixes in Capacitor and the [official plugins](https://github.com/ionic-team/capacitor-plugins). It is built with [Ionic React](https://ionicframework.com/react).
 
@@ -47,3 +49,7 @@ Then, back in this repo, run the following to link the packages in both repos to
 npm install
 npm run toggle-local
 ```
+
+
+## License
+[![FOSSA Status](https://app.fossa.com/api/projects/git%2Bgithub.com%2Fcleverpush%2Fcleverpush-capacitor-example.svg?type=large)](https://app.fossa.com/projects/git%2Bgithub.com%2Fcleverpush%2Fcleverpush-capacitor-example?ref=badge_large)
